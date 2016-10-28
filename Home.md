@@ -9,3 +9,6 @@ z3をビルドする必要がある。
 https://github.com/Z3Prover/z3
 
 ##Windows
+
+# ユースケース
+たしかthemidaでpackするとdead code祭りになった気がする(要確認)
